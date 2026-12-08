@@ -8,7 +8,7 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
 [![PyPI package](https://img.shields.io/pypi/v/daplug-s3?color=blue&label=pypi%20package)](https://pypi.org/project/daplug-s3/)
 [![License](https://img.shields.io/badge/license-apache%202.0-blue)](LICENSE)
-[![Contributions](https://img.shields.io/badge/contributions-welcome-blue)](https://github.com/paulcruse3/daplug-s3/issues)
+[![Contributions](https://img.shields.io/badge/contributions-welcome-blue)](https://github.com/dual/daplug-s3/issues)
 
 `daplug-s3` is an adapter that wraps `boto3` S3 primitives with schema-friendly helpers, SNS publishing, and convenience utilities for streaming, multipart uploads, and presigned URL generation.
 

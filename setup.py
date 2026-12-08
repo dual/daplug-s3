@@ -22,9 +22,9 @@ setup(
     packages=find_packages(),
     python_requires=">=3.10",
     install_requires=[
-        "boto3>=1.43.23,<2; python_version >= '3.10'",
-        "botocore>=1.43.23,<2; python_version >= '3.10'",
-        "jsonpickle>=4.1.2,<5; python_version >= '3.8'",
+        "boto3>=1.44.19,<2; python_version >= '3.10'",
+        "botocore>=1.44.19,<2; python_version >= '3.10'",
+        "jsonpickle>=4.1.4,<5; python_version >= '3.8'",
         "daplug-core>=1.0.0b9,<2; python_version >= '3.10'",
     ],
     keywords=[
@@ -60,6 +60,8 @@ setup(
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
         "Programming Language :: Python :: 3 :: Only",
     ],
     license="Apache License 2.0",
