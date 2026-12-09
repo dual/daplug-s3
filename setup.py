@@ -22,10 +22,10 @@ setup(
     packages=find_packages(),
     python_requires=">=3.10",
     install_requires=[
-        "boto3>=1.44.19,<2; python_version >= '3.10'",
-        "botocore>=1.44.19,<2; python_version >= '3.10'",
+        "boto3>=1.44.21,<2; python_version >= '3.10'",
+        "botocore>=1.44.21,<2; python_version >= '3.10'",
         "jsonpickle>=4.1.4,<5; python_version >= '3.8'",
-        "daplug-core>=1.0.0b9,<2; python_version >= '3.10'",
+        "daplug-core>=1.0.0,<2; python_version >= '3.10'",
     ],
     keywords=[
         "dynamodb",
